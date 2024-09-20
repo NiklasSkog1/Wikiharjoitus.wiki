@@ -10,4 +10,4 @@ Sivut tehdään markdown sivunkuvauskielellä. Niiden tietotyyppi `.md`. Kieli p
 `_` | Kursivointi | `VAIHTO` + `-`
 `>` | Kursivointi | `VAIHTO` + `<`
 `:` | Emoji | `VAIHTO` + `.`
-``` | Koodi | `VAIHTO` + `´`, `VÄLI`
+` | Koodi | `VAIHTO` + `´`, `VÄLI`
