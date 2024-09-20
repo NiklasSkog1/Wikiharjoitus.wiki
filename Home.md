@@ -5,3 +5,5 @@ Sivut tehdään markdown sivunkuvauskielellä. Niiden tietotyyppi `.md`. Kieli p
 | Tagi | Käyttötarkoitus | Näppäinkomento |
 |---|---|---|
 `#` | Otsikko | `VAIHTO` + `3`
+`**` | Lihavointi | `VAIHTO` + `'`
+`_` | Kursivointi | `VAIHTO` + `-`
